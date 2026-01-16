@@ -1,0 +1,16 @@
+{
+  "name": "starter_project",
+  "version": "1.0.0",
+  "description": "Starter project Node.js dengan Jest",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
